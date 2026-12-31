@@ -1,0 +1,15 @@
+# Unreal generated
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# IDE / local
+.vs/
+.vscode/
+.idea/
+*.sln
+.claude/settings.local.json
