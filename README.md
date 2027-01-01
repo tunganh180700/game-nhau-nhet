@@ -10,8 +10,8 @@ Game làm bằng Unreal Engine 5.9, toàn bộ bằng Blueprint. Hiện là bả
 
 | Quán | Có gì | Giá một bữa |
 |---|---|---|
-| **Quán Lẩu Tự Lọ** | 4 tầng có thang máy, sân khấu DJ và MC | 150.000đ (lẩu + bia) |
-| **Quán Bia Nhải Nhồm** | Bia cỏ, tự chọn ngồi vỉa hè hoặc trong quán, có Ông Trùm ở góc phố | 80.000đ (bia + mồi) |
+| **Quán Lẩu Tự Lọ** | 4 tầng có thang máy, sân khấu DJ và MC | 150.000đ (lẩu + 1 ly) |
+| **Quán Bia Nhải Nhồm** | Bia cỏ, tự chọn ngồi vỉa hè hoặc trong quán, có Ông Trùm ở góc phố | 80.000đ (mồi + 1 ly) |
 
 Nhấn **M** để đổi quán. Tên, ngoại hình, tiền và level được giữ nguyên.
 
@@ -23,7 +23,7 @@ Nhấn **M** để đổi quán. Tên, ngoại hình, tiền và level được 
 | **Shift** | Lướt (hồi 1,3 giây) |
 | **Space** | Nhảy |
 | **E** | Tương tác: xin bàn, ngồi, gọi món, trả tiền, thang máy, nhận việc... |
-| **R** | Uống, khi đang ngồi và đã có món |
+| **R** | Uống ly kèm bữa hoặc mua thêm ly, khi đang ngồi và đã có món |
 | **T** | Tip bồi bàn, khi có bồi bàn ở gần |
 | **M** | Đổi quán |
 | **F** / **Q** | Đấm / né, khi đang đánh nhau |
@@ -42,10 +42,10 @@ Lần đầu vào game, bạn đặt tên rồi chọn áo, màu da, tóc, mắt
 
 1. Gặp lễ tân để xin bàn. Đông khách thì phải xếp hàng. Ở quán bia, lễ tân sẽ hỏi bạn muốn ngồi vỉa hè hay trong quán.
 2. Tìm đúng số bàn, ngồi xuống và gọi món.
-3. Chờ bồi bàn mang món ra rồi uống.
+3. Chờ bồi bàn mang món ra rồi uống. Bữa ăn kèm sẵn 1 ly, từ ly sau bấm **R** để mua, 10.000đ một ly.
 4. Ăn xong thì đứng dậy, ra quầy thu ngân trả tiền.
 
-Trong lúc nhậu, bạn có thể cụng ly, trò chuyện hoặc mời bàn khác một chầu, và tip cho bồi bàn hay sân khấu.
+Bạn cũng có thể cụng ly (10.000đ), trò chuyện hoặc mời bàn khác một chầu (50.000đ), và tip cho bồi bàn hay sân khấu.
 
 ### 3. Coi chừng say
 
