@@ -13,7 +13,7 @@ Game làm bằng Unreal Engine 5.9, toàn bộ bằng Blueprint. Hiện là bả
 | **Quán Lẩu Tự Lọ** | 4 tầng có thang máy, sân khấu DJ và MC | 150.000đ (lẩu + bia) |
 | **Quán Bia Nhải Nhồm** | Bia cỏ, tự chọn ngồi vỉa hè hoặc trong quán, có Ông Trùm ở góc phố | 80.000đ (bia + mồi) |
 
-Nhấn **M** để đổi quán. Tên, ngoại hình và tiền được giữ nguyên.
+Nhấn **M** để đổi quán. Tên, ngoại hình, tiền và level được giữ nguyên.
 
 ## Điều khiển
 
@@ -40,7 +40,7 @@ Lần đầu vào game, bạn đặt tên rồi chọn áo, màu da, tóc, mắt
 
 ### 2. Đi nhậu
 
-1. Gặp lễ tân để xin bàn. Đông khách thì phải xếp hàng.
+1. Gặp lễ tân để xin bàn. Đông khách thì phải xếp hàng. Ở quán bia, lễ tân sẽ hỏi bạn muốn ngồi vỉa hè hay trong quán.
 2. Tìm đúng số bàn, ngồi xuống và gọi món.
 3. Chờ bồi bàn mang món ra rồi uống.
 4. Ăn xong thì đứng dậy, ra quầy thu ngân trả tiền.
@@ -49,7 +49,7 @@ Trong lúc nhậu, bạn có thể cụng ly, trò chuyện hoặc mời bàn kh
 
 ### 3. Coi chừng say
 
-- Mỗi ly làm tăng **độ say** và **mắc vệ sinh**.
+- Mỗi ly làm tăng **độ say** và **mắc vệ sinh**. Level cao thì lâu say hơn, xem mục [Lên level](#5-lên-level).
 - Càng say đi càng chậm, loạng choạng và hình ảnh càng nhòe. Cứ 30 giây thì tỉnh bớt một mức.
 - Say tới mức 8 là nôn. Mắc vệ sinh tới 8/8 mà chưa kịp vào nhà vệ sinh thì... không kịp nữa.
 
@@ -78,6 +78,28 @@ Bạn bắt đầu với **100.000đ**. Tiền được lưu lại khi tắt gam
 - Khi đối thủ la "Đỡ nè!!!" là nó sắp đấm, hãy bấm **Q** để né.
 - Thua mất tối đa 50.000đ tiền thuốc. Chạy thật xa thì bỏ được kèo mà không mất tiền.
 - Khi say, bạn đấm mạnh hơn nhưng dễ hụt hơn.
+
+### 5. Lên level
+
+Nhậu càng nhiều, trình độ càng cao. Level, danh xưng và thanh kinh nghiệm hiện ở góc trái màn hình, được lưu lại khi tắt game.
+
+| Việc làm | Kinh nghiệm |
+|---|---|
+| Uống một ly | +10 |
+| Cụng ly với bàn bên | +15 |
+| Mời bàn bên một chầu | +30 |
+| Trả tiền bữa nhậu | +50 |
+
+| Level | Danh xưng | Kinh nghiệm cần có | Ly "không thấm" |
+|---|---|---|---|
+| 1 | Lính Mới Tập Nhậu | 0 | Không có |
+| 2 | Dân Nhậu Vỉa Hè | 100 | Mỗi 6 ly |
+| 3 | Bợm Nhậu | 300 | Mỗi 5 ly |
+| 4 | Cao Thủ Bàn Nhậu | 700 | Mỗi 4 ly |
+| 5 | Thánh Nhậu | 1.500 | Mỗi 3 ly |
+| 6 | Huyền Thoại Bất Tử | 3.000 | Mỗi 2 ly |
+
+Ly "không thấm" không làm tăng độ say, nhưng vẫn làm mắc vệ sinh.
 
 ## Mở project
 
