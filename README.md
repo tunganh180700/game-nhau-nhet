@@ -15,6 +15,10 @@ Game làm bằng Unreal Engine 5.9, toàn bộ bằng Blueprint. Hiện là bả
 
 Nhấn **M** để đổi quán. Tên, ngoại hình, tiền và level được giữ nguyên.
 
+Trước mỗi quán có bãi xe máy, ô tô và **Bác Bảo Vệ**. Lại gần thì bác chào và nhân vật của bạn tự đáp. Đang say mà lại gần, bác sẽ khuyên bạn để xe lại. Xe chỉ để trang trí, không lái được.
+
+![Bác Bảo Vệ và bãi xe](docs/bai-xe.jpg)
+
 ## Điều khiển
 
 | Phím | Tác dụng |
@@ -126,6 +130,7 @@ Khi gửi cho người khác, hãy nén cả thư mục `Windows`, vì riêng fi
 | `Content/BomNhau/QuanBia` | Quán Bia Nhải Nhồm |
 | `Content/BomNhau/NhanVat` | Tạo nhân vật, lưu dữ liệu, xương và chuyển động |
 | `Content/BomNhau/Khach` | Khách trong quán và các câu trò chuyện |
+| `Content/BomNhau/BaoVe` | Bác Bảo Vệ và lời thoại, xe máy, ô tô |
 | `Content/BomNhau/TiOngTrum` | Ông Trùm và đối thủ đánh thuê |
 | `Content/BomNhau/UI` | Giao diện |
 | `Content/TopDown/Blueprints/BP_TopDownCharacter` | Nhân vật người chơi và phần lớn luật chơi |
