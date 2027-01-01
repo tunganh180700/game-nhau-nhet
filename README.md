@@ -92,12 +92,12 @@ Nhậu càng nhiều, trình độ càng cao. Level, danh xưng và thanh kinh n
 
 | Level | Danh xưng | Kinh nghiệm cần có | Ly "không thấm" |
 |---|---|---|---|
-| 1 | Lính Mới Tập Nhậu | 0 | Không có |
-| 2 | Dân Nhậu Vỉa Hè | 100 | Mỗi 6 ly |
-| 3 | Bợm Nhậu | 300 | Mỗi 5 ly |
-| 4 | Cao Thủ Bàn Nhậu | 700 | Mỗi 4 ly |
-| 5 | Thánh Nhậu | 1.500 | Mỗi 3 ly |
-| 6 | Huyền Thoại Bất Tử | 3.000 | Mỗi 2 ly |
+| 1 | Tiểu học | 0 | Không có |
+| 2 | Tập đú | 100 | Mỗi 6 ly |
+| 3 | Bợm nhậu | 300 | Mỗi 5 ly |
+| 4 | Súc vật ép uống | 700 | Mỗi 4 ly |
+| 5 | Minh chề | 1.500 | Mỗi 3 ly |
+| 6 | Nát | 3.000 | Mỗi 2 ly |
 
 Ly "không thấm" không làm tăng độ say, nhưng vẫn làm mắc vệ sinh.
 
