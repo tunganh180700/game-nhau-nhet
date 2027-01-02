@@ -10,7 +10,7 @@ Game làm bằng Unreal Engine 5.9, toàn bộ bằng Blueprint. Hiện là bả
 
 | Quán | Có gì | Giá một bữa |
 |---|---|---|
-| **Quán Lẩu Tự Lọ** | 4 tầng có thang máy, sân khấu DJ và MC | 150.000đ (lẩu + 1 ly) |
+| **Quán Lẩu Tự Lọ** | 4 tầng có thang máy, 31 bàn (tầng 1 có 7 bàn, tầng 2–4 mỗi tầng 8 bàn), sân khấu DJ và MC | 150.000đ (lẩu + 1 ly) |
 | **Quán Bia Nhải Nhồm** | Bia cỏ, tự chọn ngồi vỉa hè hoặc trong quán, có Ông Trùm ở góc phố | 80.000đ (mồi + 1 ly) |
 
 Nhấn **M** để đổi quán. Tên, ngoại hình, tiền và level được giữ nguyên.
@@ -18,6 +18,24 @@ Nhấn **M** để đổi quán. Tên, ngoại hình, tiền và level được 
 Trước mỗi quán có bãi xe máy, ô tô và **Bác Bảo Vệ**. Lại gần thì bác chào và nhân vật của bạn tự đáp. Đang say mà lại gần, bác sẽ khuyên bạn để xe lại. Xe chỉ để trang trí, không lái được.
 
 ![Bác Bảo Vệ và bãi xe](docs/bai-xe.jpg)
+
+## Khách quen của quán
+
+Ngoài người chơi, trong quán còn có các nhân vật tự xếp hàng, ăn uống, tính tiền và tám chuyện với nhau. Chín vị khách mới, mỗi vị có ba câu thoại riêng:
+
+![Khách quen của quán](docs/khach-quen.jpg)
+
+| Nhân vật | Kiểu | Quán | Câu cửa miệng |
+|---|---|---|---|
+| **Tí Xe Ôm** | Tí | Lẩu | "Ăn xong ai về tui chở, tui uống trà đá thôi!" |
+| **Tí Văn Phòng** | Tí | Lẩu | "Deadline tính sau, lẩu sôi rồi!" |
+| **Tí Sống Ảo** | Tí | Lẩu | "Khoan đụng đũa! Để tui chụp cái đã!" |
+| **Tí Gym** | Tí | Bia | "Nâng vại cũng là nâng tạ nha!" |
+| **Ông Nội Tí** | Tí | Bia | "Hồi đó có hai hào một vại thôi con ạ!" |
+| **Robot Bíp Bíp** | Người máy | Lẩu | "Bíp bíp! Phát hiện thịt bò chín tới!" |
+| **Anh Trâu** | Con trâu | Lẩu | "Ụm bò... í lộn, ụm trâu!" |
+| **Zíp Ngoài Hành Tinh** | Người ngoài hành tinh | Lẩu | "Trái Đất được tha, vì có món lẩu!" |
+| **Ma Men** | Con ma | Bia | "Hù! Ai bỏ dở ly bia đó?" |
 
 ## Điều khiển
 
@@ -30,7 +48,9 @@ Trước mỗi quán có bãi xe máy, ô tô và **Bác Bảo Vệ**. Lại g�
 | **R** | Uống ly kèm bữa hoặc mua thêm ly, khi đang ngồi và đã có món |
 | **T** | Tip bồi bàn, khi có bồi bàn ở gần |
 | **M** | Đổi quán |
-| **F** / **Q** | Đấm / né, khi đang đánh nhau |
+| **Chuột trái** | Đấm, khi đang đánh nhau |
+| **Giữ chuột phải** | Chặn đòn, khi đang đánh nhau |
+| **Q** | Né, khi đang đánh nhau |
 
 Dòng chữ ở cuối màn hình luôn cho biết lúc đó bấm được phím gì.
 
@@ -79,7 +99,8 @@ Bạn bắt đầu với **100.000đ**. Tiền được lưu lại khi tắt gam
 | Tí Búa | 300.000đ | 150.000đ |
 
 - Thắng đối thủ trước mới mở đối thủ sau. Thắng xong nhớ về gặp Ông Trùm lấy tiền.
-- Khi đối thủ la "Đỡ nè!!!" là nó sắp đấm, hãy bấm **Q** để né.
+- Khi đối thủ la "Đỡ nè!!!" là nó sắp đấm, hãy giữ **chuột phải** để chặn hoặc bấm **Q** để né.
+- Chặn giảm khoảng 80% sát thương, nhưng lúc đang chặn thì đi chậm và không đấm được. Né đúng lúc thì không mất máu.
 - Thua mất tối đa 50.000đ tiền thuốc. Chạy thật xa thì bỏ được kèo mà không mất tiền.
 - Khi say, bạn đấm mạnh hơn nhưng dễ hụt hơn.
 
@@ -130,6 +151,7 @@ Khi gửi cho người khác, hãy nén cả thư mục `Windows`, vì riêng fi
 | `Content/BomNhau/QuanBia` | Quán Bia Nhải Nhồm |
 | `Content/BomNhau/NhanVat` | Tạo nhân vật, lưu dữ liệu, xương và chuyển động |
 | `Content/BomNhau/Khach` | Khách trong quán và các câu trò chuyện |
+| `Content/BomNhau/Khach/KhachMoi` | Chín vị khách quen: năm Tí và bốn nhân vật kiểu khác |
 | `Content/BomNhau/BaoVe` | Bác Bảo Vệ và lời thoại, xe máy, ô tô |
 | `Content/BomNhau/TiOngTrum` | Ông Trùm và đối thủ đánh thuê |
 | `Content/BomNhau/UI` | Giao diện |
